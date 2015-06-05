@@ -15,10 +15,10 @@ An ideal solution for shared hosting environments, where often it's not usually 
 - [README Documentatie (Nederlandse)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.nl.INCOMPLETE.txt) (Incompleet)
 - [README Documentação (Português)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.pt.txt)
 
-**Wiki Contents:**
-
-For users of phpMussel and deployment related topics:
+General guides and guidelines:
+- [\[Guide\] Reducing Usage, Size, Footprint.](https://github.com/Maikuolan/phpMussel/wiki/User:Guidelines:Reducing-Usage-Size-Footprint)
 - W.I.P.
 
-For developers:
+Developer guides and guidelines:
+- [\[Guide\] Documentation.](https://github.com/Maikuolan/phpMussel/wiki/Dev:Guidelines:Documentation)
 - W.I.P.

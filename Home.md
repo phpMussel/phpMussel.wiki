@@ -1,24 +1,33 @@
-## Welcome to the phpMussel wiki!
+## **What is phpMussel?**
 
- _I'm still very new to working with GitHub Wikis, and I've only just began working on this one today (2015.06.05), so, it may look very incomplete for a while yet. Please be patient!_
+An ideal solution for shared hosting environments, where it's often not possible to utilise or install conventional anti-virus protection solutions, phpMussel is a PHP script designed to **detect trojans, viruses, malware and other threats** within files uploaded to your system wherever the script is hooked, based on the signatures of [ClamAV](http://www.clamav.net/) and others.
 
-_**What is phpMussel?**_
+### Features:
+- Licensed as [GNU General Public License version 2.0](https://github.com/Maikuolan/phpMussel/blob/master/_docs/LICENSE) (GPLv2).
+- Easy to install, easy to customise, easy to use.
+- Works for any system with PHP+PCRE installed, regardless of OS (PHP+PCRE required).
+- Fully configurable based on your needs.
+- Ideal solution for shared hosting services.
+- Ideal solution for forum systems in need of file upload protection.
+- Does NOT require shell access.
+- Does NOT require administrative privileges.
+- CLI mode available (for now, just under Windows, very soon with other OS).
+- Good, strong, stable support base.
 
-An ideal solution for shared hosting environments, where often it's not usually possible to install conventional anti-virus protection solutions, phpMussel is a PHP script designed to detect trojans, viruses, malware and other threats within files uploaded to your system wherever the script is hooked, based on the signatures of ClamAV and others. For information regarding how to install and how to use phpMussel, please refer to the documentation include within the "_docs" directory of this repository.
+### Documentation:
 
-- [README Documentation (English)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.en.txt)
-- [README Dokumentation (Deutsch)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.de.txt)
-- [README Documentación (Español)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.es.txt)
-- [README Documentation (Français)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.fr.txt)
-- [README Dokumentasi (Bahasa Indonesia)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.id.txt)
-- [README Documentazione (Italiano)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.it.txt)
-- [README Documentatie (Nederlandse)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.nl.INCOMPLETE.txt) (Incompleet)
-- [README Documentação (Português)](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.pt.txt)
+README/Plain-text: [ **[English](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.en.txt) | [Deutsch](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.de.txt) | [Español](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.es.txt) | [Français](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.fr.txt) | [Bahasa Indonesia](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.id.txt) | [Italiano](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.it.txt) | *[Nederlandse](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.nl.INCOMPLETE.txt) | [Português](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.pt.txt)** ] *- W.I.P.
 
-General guides and guidelines:
+README/Markdown: [ **[English](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.en.md) | [Deutsch](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.de.md) | [Español](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.es.md) | [Français](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.fr.md) | [Bahasa Indonesia](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.id.md) | [Italiano](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.it.md) | *[Nederlandse](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.nl.INCOMPLETE.md) | [Português](https://github.com/Maikuolan/phpMussel/blob/master/_docs/readme.pt.md)** ] *- W.I.P.
+
+[\[CONTRIBUTING.md\] **Want to help?**](https://github.com/Maikuolan/phpMussel/blob/master/CONTRIBUTING.md)
+
+### Wiki Contents:
+
+#### General guides and guidelines:
 - [\[Guide\] Reducing Usage, Size, Footprint.](https://github.com/Maikuolan/phpMussel/wiki/User:Guidelines:Reducing-Usage-Size-Footprint)
 - W.I.P.
 
-Developer guides and guidelines:
+#### Developer guides and guidelines:
 - [\[Guide\] Documentation.](https://github.com/Maikuolan/phpMussel/wiki/Dev:Guidelines:Documentation)
 - W.I.P.
